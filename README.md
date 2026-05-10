@@ -23,6 +23,9 @@ The entire system operates synchronously using clock-driven sequential logic.
 
 # ⚙️ System Architecture
 
+<img width="1760" height="893" alt="ChatGPT Image May 10, 2026, 06_42_14 PM" src="https://github.com/user-attachments/assets/ee4a3427-73d6-493d-8f8b-54b2b6bde08b" />
+
+
 ## Before 50th Data
 
 Input → TX → RX → Output
